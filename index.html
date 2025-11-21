@@ -11,15 +11,16 @@
 </head>
 
 <body>
-    <main>
-        <fieldset>
-            <legend>Storage and Cookie</legend>
-            <input type="text" id="input">
-            <button id="btn_save">Запомнить</button>
-            <button id="btn_remove">Удалить сохранение</button>
-            <p id="text">Запоминаю ваш текст</p>
-        </fieldset>
-    </main>
+    <header class="header container">
+        <form class="form-control">
+            <label><input class="form-control__input" type="text" placeholder="Какие планы?"></label>
+            <button class="form-control__button" type="submit">Добавить</button>
+        </form>
+    </header>
+    <div class="todo container">
+        <ul class="todo__list todo__list--simple"></ul>
+        <ul class="todo__list todo__list--complited"></ul> 
+    </div>         
 
 </body>
 

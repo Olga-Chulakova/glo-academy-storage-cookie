@@ -1,8 +1,94 @@
-main {
-    margin-top: 100px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  height: 100%;
+  color: black;
+  background-color: #F0FFFF;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.header {
+    background-color:aqua;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.form-control {
+    display: flex;
+}
+
+.form-control label {
+    width: 80%;
+}
+
+.form-control__input {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffffff;
+    outline: none;
+    border: 1px solid gray;
+}
+
+.form-control__button {
+    width: 20%;
+    background-color: #ffffff;
+    border: 1px solid gray;
+    border-left: none;
+    cursor: pointer;
+}
+
+.todo {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.todo__list {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid gray;
+}
+
+.todo__buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo__remove-btn,
+.todo__complete-btn {
+  border: 1px solid gray;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.todo__list--complited .todo__complete-btn {
+  background-color: aqua;
+}
